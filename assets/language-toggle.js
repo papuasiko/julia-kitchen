@@ -59,8 +59,15 @@
     '<a href="' + depth + 'main/breads.html" data-category="breads">Випічка</a>';
 
   const path = window.location.pathname;
-  const activeCategory = ['desserts','soups','meals','sauces','breads']
+  let activeCategory = ['desserts','soups','meals','sauces','breads']
     .find(category => path.includes('/' + category + '.') || path.includes('/' + category + '/'));
+  if (!activeCategory) {
+    activeCategory = path.includes('/recipes/desserts/') ? 'desserts' :
+      path.includes('/recipes/soups/') ? 'soups' :
+      path.includes('/recipes/meals/') ? 'meals' :
+      path.includes('/recipes/sauces/') ? 'sauces' :
+      path.includes('/recipes/breads/') ? 'breads' : null;
+  }
   if (activeCategory) {
     const activeLink = categories.querySelector('[data-category="' + activeCategory + '"]');
     if (activeLink) activeLink.classList.add('active');
