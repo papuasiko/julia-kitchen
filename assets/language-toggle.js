@@ -1,21 +1,38 @@
 (() => {
-  const saved = localStorage.getItem('kitchen-language') || 'en';
+  const pageLanguage = document.documentElement.lang === 'en' ? 'en' : 'uk';
+  const saved = localStorage.getItem('kitchen-language') || 'uk';
 
-  const setCookie = (lang) => {
-    document.cookie = `googtrans=/uk/${lang};path=/`;
+  const setTranslationCookie = (targetLanguage) => {
+    document.cookie = `googtrans=/${pageLanguage}/${targetLanguage};path=/`;
   };
 
-  const applyLanguage = (lang) => {
-    localStorage.setItem('kitchen-language', lang);
+  const applyLanguage = (targetLanguage) => {
+    localStorage.setItem('kitchen-language', targetLanguage);
+
+    document.documentElement.lang = targetLanguage;
     document.querySelectorAll('.language-toggle button').forEach(button => {
-      button.classList.toggle('active', button.dataset.lang === lang);
+      button.classList.toggle('active', button.dataset.lang === targetLanguage);
     });
 
-    setCookie(lang);
+    const search = document.querySelector('.recipe-search');
+    if (search) {
+      search.placeholder = targetLanguage === 'uk' ? 'Пошук рецептів' : 'Search recipes';
+      search.setAttribute('aria-label', targetLanguage === 'uk' ? 'Пошук рецептів' : 'Search recipes');
+    }
+
+    setTranslationCookie(targetLanguage);
+
     const combo = document.querySelector('.goog-te-combo');
     if (combo) {
-      combo.value = lang;
+      combo.value = targetLanguage;
       combo.dispatchEvent(new Event('change'));
+    }
+
+    if (targetLanguage === pageLanguage) {
+      document.cookie = 'googtrans=;expires=Thu, 01 Jan 1970 00:00:00 UTC;path=/';
+      if (document.querySelector('body').classList.contains('translated-ltr') || document.querySelector('body').classList.contains('translated-rtl')) {
+        location.reload();
+      }
     }
   };
 
@@ -25,26 +42,25 @@
   const search = document.createElement('input');
   search.type = 'search';
   search.className = 'recipe-search';
-  search.placeholder = 'Search recipes';
-  search.setAttribute('aria-label', 'Search recipes');
+  search.placeholder = saved === 'uk' ? 'Пошук рецептів' : 'Search recipes';
+  search.setAttribute('aria-label', saved === 'uk' ? 'Пошук рецептів' : 'Search recipes');
 
   const toggle = document.createElement('div');
   toggle.className = 'language-toggle';
   toggle.setAttribute('aria-label', 'Recipe language');
-  toggle.innerHTML = '<button type="button" data-lang="uk">UA</button><button type="button" data-lang="en">EN</button>';
+  toggle.innerHTML = '<button type="button" data-lang="uk" aria-label="Українська">УКР</button><button type="button" data-lang="en" aria-label="English">АНГЛ</button>'; 
+
   utility.appendChild(search);
   utility.appendChild(toggle);
   document.body.appendChild(utility);
 
-  const filterCards = () => {
+  search.addEventListener('input', () => {
     const query = search.value.trim().toLocaleLowerCase();
     document.querySelectorAll('.card').forEach(card => {
       const name = card.textContent.toLocaleLowerCase();
       card.classList.toggle('search-hidden', Boolean(query) && !name.includes(query));
     });
-  };
-
-  search.addEventListener('input', filterCards);
+  });
 
   toggle.querySelectorAll('button').forEach(button => {
     button.addEventListener('click', () => applyLanguage(button.dataset.lang));
@@ -57,20 +73,24 @@
 
   window.googleTranslateElementInit = () => {
     new google.translate.TranslateElement({
-      pageLanguage: 'uk',
+      pageLanguage,
       includedLanguages: 'en,uk',
       autoDisplay: false
     }, 'google_translate_element');
 
     setTimeout(() => {
-      document.querySelectorAll('.language-toggle button').forEach(button => {
+      toggle.querySelectorAll('button').forEach(button => {
         button.classList.toggle('active', button.dataset.lang === saved);
       });
-      applyLanguage(saved);
-    }, 700);
+
+      if (saved !== pageLanguage) {
+        applyLanguage(saved);
+      }
+    }, 500);
   };
 
-  const script = document.createElement('script');
-  script.src = '//translate.google.com/translate_a/element.js?cb=googleTranslateElementInit';
-  document.head.appendChild(script);
+  const translateScript = document.createElement('script');
+  translateScript.src = 'https://translate.google.com/translate_a/element.js?cb=googleTranslateElementInit';
+  translateScript.async = true;
+  document.head.appendChild(translateScript);
 })();
