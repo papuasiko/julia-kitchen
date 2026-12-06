@@ -46,7 +46,7 @@
   home.className = 'sticky-home';
   home.href = depth + 'index.html';
   home.setAttribute('aria-label', 'Home');
-  home.innerHTML = '<span>🏠</span><span>Julia\'s Kitchen</span>';
+  home.innerHTML = '<span>👩‍🍳</span><span>Julia\'s Kitchen</span>';
 
   const categories = document.createElement('nav');
   categories.className = 'sticky-category-nav';
