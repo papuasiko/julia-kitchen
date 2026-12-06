@@ -14,6 +14,14 @@
       button.classList.toggle('active', button.dataset.lang === targetLanguage);
     });
 
+    const categoryLabels = targetLanguage === 'uk'
+      ? { desserts: 'Десерти', soups: 'Супи', meals: 'Страви', sauces: 'Соуси', breads: 'Випічка' }
+      : { desserts: 'Desserts', soups: 'Soups', meals: 'Meals', sauces: 'Sauces', breads: 'Bread' };
+    document.querySelectorAll('.sticky-category-nav a[data-category]').forEach(link => {
+      const label = categoryLabels[link.dataset.category];
+      if (label) link.textContent = label;
+    });
+
     const search = document.querySelector('.recipe-search');
     if (search) {
       search.placeholder = targetLanguage === 'uk' ? 'Пошук рецептів' : 'Search recipes';
@@ -54,9 +62,9 @@
   categories.innerHTML =
     '<a href="' + depth + 'main/desserts.html" data-category="desserts">Desserts</a>' +
     '<a href="' + depth + 'main/soups.html" data-category="soups">Soups</a>' +
-    '<a href="' + depth + 'main/meals.html" data-category="meals">Страви</a>' +
+    '<a href="' + depth + 'main/meals.html" data-category="meals">Meals</a>' +
     '<a href="' + depth + 'main/sauces.html" data-category="sauces">Sauces</a>' +
-    '<a href="' + depth + 'main/breads.html" data-category="breads">Випічка</a>';
+    '<a href="' + depth + 'main/breads.html" data-category="breads">Bread</a>';
 
   const path = window.location.pathname;
   let activeCategory = ['desserts','soups','meals','sauces','breads']
@@ -93,6 +101,8 @@
   navbar.appendChild(categories);
   navbar.appendChild(controls);
   document.body.insertBefore(navbar, document.body.firstChild);
+
+  if (saved === 'uk') applyLanguage('uk');
 
   search.addEventListener('input', () => {
     const query = search.value.trim().toLocaleLowerCase();
