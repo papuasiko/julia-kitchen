@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Julia's Gooey 100% Cacao Brownies | Culinary Guide</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="../../assets/language-toggle.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap');
+        
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #F9FAFB;
+            color: #1F2937;
+        }
+
+        .accent-border {
+            border-left: 4px solid #6E4631;
+        }
+
+        /* Custom Checkbox Styling */
+        input:checked + span {
+            text-decoration: line-through;
+            color: #9CA3AF;
+        }
+
+        .step-card {
+            transition: all 0.3s ease;
+        }
+        
+        .step-card:hover {
+            transform: translateX(5px);
+        }
+    </style>
+</head>
+<body class="min-h-screen py-10 px-4 md:px-12">
+
+    <main class="max-w-5xl mx-auto">
+             <!-- Navigation -->
+        <nav class="mb-8">
+            <a href="../../main/desserts.html" class="text-orange-600 font-bold hover:underline">← Back to Desserts</a>
+            <a href="../../index.html" aria-label="Home" class="text-xl ml-4" style="text-decoration: none;">🏠</a>
+        </nav>
+        <!-- Hero Header -->
+        <header class="mb-12 text-center md:text-left">
+            <span class="inline-block py-1 px-3 mb-3 bg-amber-100 text-amber-800 font-bold text-xs tracking-widest uppercase rounded-full">
+                Chocolate Essential
+            </span>
+            <h1 class="text-4xl md:text-6xl font-bold text-slate-900 mb-6 leading-tight">
+                Julia's Gooey <br class="hidden md:block"> 100% Cacao Brownies
+            </h1>
+            
+            <!-- Quick Facts -->
+            <div class="flex flex-wrap gap-4 justify-center md:justify-start mt-6">
+                <div class="bg-white p-4 rounded-xl shadow-sm border border-slate-100 min-w-[140px]">
+                    <p class="text-xs text-slate-400 uppercase font-semibold">Prep Time</p>
+                    <p class="text-lg font-bold">15 Mins</p>
+                </div>
+                <div class="bg-white p-4 rounded-xl shadow-sm border border-slate-100 min-w-[140px]">
+                    <p class="text-xs text-slate-400 uppercase font-semibold">Cook Time</p>
+                    <p class="text-lg font-bold">15-20 Mins</p>
+                </div>
+                <div class="bg-white p-4 rounded-xl shadow-sm border border-slate-100 min-w-[140px]">
+                    <p class="text-xs text-slate-400 uppercase font-semibold">Temperature</p>
+                    <p class="text-lg font-bold">177°C (350°F)</p>
+                </div>
+            </div>
+        </header>
+
+        <!-- Main Content -->
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-12">
+            
+            <!-- Left Column: Ingredients -->
+            <section class="md:col-span-1">
+                <h2 class="text-2xl font-bold mb-6 pb-2 border-b-2 border-slate-200">Ingredients</h2>
+                <ul class="space-y-4">
+                    <li class="flex items-center gap-3">
+                        <input type="checkbox" id="i1" class="w-5 h-5 accent-amber-800 cursor-pointer">
+                        <label for="i1" class="cursor-pointer text-lg">1 cup (2 sticks) Butter, melted</label>
+                    </li>
+                    <li class="flex items-center gap-3">
+                        <input type="checkbox" id="i2" class="w-5 h-5 accent-amber-800 cursor-pointer">
+                        <label for="i2" class="cursor-pointer text-lg">2 cups Packed Brown Sugar</label>
+                    </li>
+                    <li class="flex items-center gap-3">
+                        <input type="checkbox" id="i3" class="w-5 h-5 accent-amber-800 cursor-pointer">
+                        <label for="i3" class="cursor-pointer text-lg">4 Large Eggs</label>
+                    </li>
+                    <li class="flex items-center gap-3">
+                        <input type="checkbox" id="i4" class="w-5 h-5 accent-amber-800 cursor-pointer">
+                        <label for="i4" class="cursor-pointer text-lg">1 tbsp Vanilla Extract</label>
+                    </li>
+                    <li class="flex items-center gap-3">
+                        <input type="checkbox" id="i5" class="w-5 h-5 accent-amber-800 cursor-pointer">
+                        <label for="i5" class="cursor-pointer text-lg">1 cup 100% Cacao Powder, sifted</label>
+                    </li>
+                    <li class="flex items-center gap-3">
+                        <input type="checkbox" id="i6" class="w-5 h-5 accent-amber-800 cursor-pointer">
+                        <label for="i6" class="cursor-pointer text-lg">1 cup All-Purpose Flour</label>
+                    </li>
+                    <li class="flex items-center gap-3">
+                        <input type="checkbox" id="i7" class="w-5 h-5 accent-amber-800 cursor-pointer">
+                        <label for="i7" class="cursor-pointer text-lg">2 tbsp Heavy Cream & 2 tbsp Milk</label>
+                    </li>
+                </ul>
+            </section>
+
+            <!-- Right Column: Instructions -->
+            <section class="md:col-span-2">
+                <h2 class="text-2xl font-bold mb-6 pb-2 border-b-2 border-slate-200">Cooking Steps</h2>
+                <div class="space-y-6">
+                    <!-- Step Cards -->
+                    <div class="step-card bg-white p-6 rounded-2xl shadow-sm border border-slate-100">
+                        <span class="text-amber-800 font-bold">01</span>
+                        <p class="text-xl mt-2 font-medium">Preheat oven to 350°F (175°C) and line an 8x8 metal pan with parchment paper.</p>
+                    </div>
+                    <div class="step-card bg-white p-6 rounded-2xl shadow-sm border border-slate-100">
+                        <span class="text-amber-800 font-bold">02</span>
+                        <p class="text-xl mt-2 font-medium">Whisk melted butter and brown sugar until glossy; stir in eggs, vanilla, milk, and cream.</p>
+                    </div>
+                    <div class="step-card bg-white p-6 rounded-2xl shadow-sm border border-slate-100">
+                        <span class="text-amber-800 font-bold">03</span>
+                        <p class="text-xl mt-2 font-medium">Gently fold in sifted cacao, flour, baking powder, and a pinch of salt until just combined.</p>
+                    </div>
+                    <div class="step-card bg-white p-6 rounded-2xl shadow-sm border border-slate-100">
+                        <span class="text-amber-800 font-bold">04</span>
+                        <p class="text-xl mt-2 font-medium">Pour into the pan and bake on the bottom shelf for 15-20 minutes.</p>
+                    </div>
+                    <div class="step-card bg-white p-6 rounded-2xl shadow-sm border border-slate-100">
+                        <span class="text-amber-800 font-bold">05</span>
+                        <p class="text-xl mt-2 font-medium">Test with a knife; it should come out with moist, dark crumbs. If desired, pull early for extra goo!</p>
+                    </div>
+                </div>
+            </section>
+        </div>
+
+        <!-- Chef's Tips -->
+        <section class="mt-16 bg-amber-50 p-8 rounded-3xl accent-border">
+            <h3 class="text-2xl font-bold text-amber-950 mb-4">Julia’s Pro-Tips</h3>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6 text-amber-900/80">
+                <p><strong>The Early Pull:</strong> Trust your gut. Pull them early if edges are set; the center will firm up as it cools.</p>
+                <p><strong>Cooling is Key:</strong> Do not slice immediately! Cool for at least 1 hour in the pan, then chill in the fridge for the perfect fudge texture.</p>
+                <p><strong>Use the Bottom Shelf:</strong> Since you have a 2-shelf oven, bottom shelf provides the best ambient heat for the gooey center.</p>
+                <p><strong>Parchment is your friend:</strong> Lining the metal pan ensures easy removal of your soft, fudgy brownies without breaking them.</p>
+            </div>
+        </section>
+    </main>
+
+    <script>
+        // Simple interactivity to track progress
+        document.querySelectorAll('input[type="checkbox"]').forEach(box => {
+            box.addEventListener('change', (e) => {
+                const label = e.target.nextElementSibling;
+                if (e.target.checked) {
+                    label.classList.add('text-slate-400');
+                } else {
+                    label.classList.remove('text-slate-400');
+                }
+            });
+        });
+    </script>
+    <script src="../../assets/language-toggle.js"></script>
+</body>
+</html>

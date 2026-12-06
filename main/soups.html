@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Soups | Julia's Kitchen</title>
+    <style>
+        :root { --bg-color: #fdf6f6; --card-bg: #ffffff; --primary-text: #7d6e6e; --accent-color: #f8d7da; --border-radius: 20px; }
+        body { font-family: 'Segoe UI', sans-serif; background-color: var(--bg-color); color: var(--primary-text); padding: 20px; display: flex; flex-direction: column; align-items: center; }
+        nav { margin-bottom: 40px; }
+        nav a { text-decoration: none; color: var(--primary-text); padding: 10px 20px; background: var(--card-bg); border-radius: var(--border-radius); margin: 0 10px; border: 1px solid var(--accent-color); }
+        .container { display: grid; grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); gap: 20px; width: 100%; max-width: 1000px; }
+        .card { background: var(--card-bg); padding: 20px; border-radius: var(--border-radius); text-align: center; border: 1px solid var(--accent-color); transition: 0.2s; }
+        .card:hover { transform: translateY(-5px); }
+        .card a { text-decoration: none; color: var(--primary-text); font-weight: bold; }
+    </style>
+    <link rel="stylesheet" href="../assets/language-toggle.css">
+</head>
+<body>
+    <h1>Soups</h1>
+    <nav><a href="../index.html" aria-label="Home">🏠</a></nav>
+    
+    <div class="container">
+        <div class="card"><a href="../recipes/soups/Суп%20з%20фрикадельками.html">Суп з фрикадельками</a></div>
+    </div>
+    <script src="../assets/language-toggle.js"></script>
+</body>
+</html>

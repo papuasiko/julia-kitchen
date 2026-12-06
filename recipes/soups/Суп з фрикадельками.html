@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Суп з фрикадельками | Julia's Kitchen</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="../../assets/language-toggle.css">
+    <script src="../../assets/language-toggle.js" defer></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap');
+        body { font-family: 'Inter', sans-serif; background-color: #F9FAFB; color: #1F2937; }
+        input:checked + span { text-decoration: line-through; color: #9CA3AF; }
+        .step-card { transition: all 0.3s ease; }
+        .step-card:hover { transform: translateX(5px); }
+    </style>
+</head>
+<body class="min-h-screen py-10 px-4 md:px-12">
+<main class="max-w-5xl mx-auto">
+    <nav class="mb-8"><a href="../../main/soups.html" class="text-orange-600 font-bold hover:underline">← Назад до супів</a> <a href="../../index.html" aria-label="Home" class="text-xl ml-4" style="text-decoration:none">🏠</a></nav>
+    <header class="mb-12 text-center md:text-left"><span class="inline-block py-1 px-3 mb-3 bg-amber-100 text-amber-800 font-bold text-xs tracking-widest uppercase rounded-full">Суп</span><h1 class="text-4xl md:text-6xl font-bold text-slate-900 mb-6">Суп з фрикадельками</h1></header>
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-12">
+        <section class="md:col-span-1"><h2 class="text-2xl font-bold mb-6 pb-2 border-b-2 border-slate-200">Інгредієнти</h2>
+            <h3 class="font-bold text-slate-700 mb-3">Фрикадельки</h3><ul class="space-y-4 mb-8">
+            <li class="flex items-center gap-3"><input type="checkbox" id="p1" class="w-5 h-5 accent-amber-800"><label for="p1"><span>500 г свинячого фаршу</span></label></li>
+            <li class="flex items-center gap-3"><input type="checkbox" id="p2" class="w-5 h-5 accent-amber-800"><label for="p2"><span>1 невелика цибулина, натерта</span></label></li>
+            <li class="flex items-center gap-3"><input type="checkbox" id="p3" class="w-5 h-5 accent-amber-800"><label for="p3"><span>Сіль, перець і дрібка сушеного часнику за смаком</span></label></li></ul>
+            <h3 class="font-bold text-slate-700 mb-3">Суп</h3><ul class="space-y-4">
+            <li class="flex items-center gap-3"><input type="checkbox" id="s1" class="w-5 h-5 accent-amber-800"><label for="s1"><span>3–4 картоплини, кубиками</span></label></li>
+            <li class="flex items-center gap-3"><input type="checkbox" id="s2" class="w-5 h-5 accent-amber-800"><label for="s2"><span>1 морква</span></label></li>
+            <li class="flex items-center gap-3"><input type="checkbox" id="s3" class="w-5 h-5 accent-amber-800"><label for="s3"><span>1 цибулина для засмажки</span></label></li>
+            <li class="flex items-center gap-3"><input type="checkbox" id="s4" class="w-5 h-5 accent-amber-800"><label for="s4"><span>3–4 ст. л. промитого білого рису</span></label></li>
+            <li class="flex items-center gap-3"><input type="checkbox" id="s5" class="w-5 h-5 accent-amber-800"><label for="s5"><span>1–2 ст. л. рослинної олії</span></label></li>
+            <li class="flex items-center gap-3"><input type="checkbox" id="s6" class="w-5 h-5 accent-amber-800"><label for="s6"><span>1,5–2 л води або бульйону</span></label></li>
+            <li class="flex items-center gap-3"><input type="checkbox" id="s7" class="w-5 h-5 accent-amber-800"><label for="s7"><span>1–2 лаврові листки</span></label></li>
+            <li class="flex items-center gap-3"><input type="checkbox" id="s8" class="w-5 h-5 accent-amber-800"><label for="s8"><span>Кріп або петрушка</span></label></li></ul>
+        </section>
+        <section class="md:col-span-2"><h2 class="text-2xl font-bold mb-6 pb-2 border-b-2 border-slate-200">Приготування в Instant Pot</h2><div class="space-y-6">
+            <div class="step-card bg-white p-6 rounded-2xl shadow-sm border border-slate-100"><span class="text-amber-800 font-bold block mb-1">Крок 01: Фрикадельки</span><p class="text-lg">Змішайте розморожений свинячий фарш із натертою цибулею, сіллю та перцем. Вологими руками сформуйте невеликі фрикадельки розміром із волоський горіх.</p></div>
+            <div class="step-card bg-white p-6 rounded-2xl shadow-sm border border-slate-100"><span class="text-amber-800 font-bold block mb-1">Крок 02: Засмажка</span><p class="text-lg">Увімкніть режим Sauté, розігрійте олію й обсмажте дрібно нарізану цибулю 2–3 хвилини до прозорості. Додайте моркву й готуйте ще 2 хвилини. Натисніть Cancel.</p></div>
+            <div class="step-card bg-white p-6 rounded-2xl shadow-sm border border-slate-100"><span class="text-amber-800 font-bold block mb-1">Крок 03: Закласти інгредієнти</span><p class="text-lg">Додайте картоплю, промитий рис і лавровий лист, зверху акуратно викладіть фрикадельки. Залийте 1,5–2 л води або бульйону, не перевищуючи позначку MAX, і посоліть.</p></div>
+            <div class="step-card bg-white p-6 rounded-2xl shadow-sm border border-slate-100"><span class="text-amber-800 font-bold block mb-1">Крок 04: Pressure Cook</span><p class="text-lg">Закрийте кришку й установіть клапан у Sealing. Оберіть Pressure Cook на High і встановіть 5 хвилин.</p></div>
+            <div class="step-card bg-white p-6 rounded-2xl shadow-sm border border-slate-100"><span class="text-amber-800 font-bold block mb-1">Крок 05: Quick Release</span><p class="text-lg">Одразу після сигналу переведіть клапан у Venting. Якщо з парою вилітають бризки бульйону, ненадовго поверніть клапан у Sealing, зачекайте хвилину й продовжуйте випускати пару короткими натисканнями.</p></div>
+            <div class="step-card bg-white p-6 rounded-2xl shadow-sm border border-slate-100"><span class="text-amber-800 font-bold block mb-1">Крок 06: Завершення</span><p class="text-lg">Коли поплавець опуститься й індикатор згасне, відкрийте кришку. Вийміть лавровий лист, додайте зелень, натисніть Cancel і дайте супу настоятися під кришкою 5–10 хвилин.</p></div>
+        </div></section>
+    </div>
+</main>
+<script>document.querySelectorAll('input[type="checkbox"]').forEach(box=>{box.addEventListener('change',e=>{const label=e.target.nextElementSibling;e.target.checked?label.classList.add('text-slate-400'):label.classList.remove('text-slate-400')})});</script>
+</body></html>

@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Meals | Julia's Kitchen</title>
+    <style>
+        :root { --bg-color: #fdf6f6; --card-bg: #ffffff; --primary-text: #7d6e6e; --accent-color: #f8d7da; --border-radius: 20px; }
+        body { font-family: 'Segoe UI', sans-serif; background-color: var(--bg-color); color: var(--primary-text); padding: 20px; display: flex; flex-direction: column; align-items: center; }
+        nav { margin-bottom: 40px; }
+        nav a { text-decoration: none; color: var(--primary-text); padding: 10px 20px; background: var(--card-bg); border-radius: var(--border-radius); margin: 0 10px; border: 1px solid var(--accent-color); }
+        .container { display: grid; grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); gap: 20px; width: 100%; max-width: 1000px; }
+        .card { background: var(--card-bg); padding: 20px; border-radius: var(--border-radius); text-align: center; border: 1px solid var(--accent-color); transition: 0.2s; }
+        .card:hover { transform: translateY(-5px); }
+        .card a { text-decoration: none; color: var(--primary-text); font-weight: bold; }
+    </style>
+    <link rel="stylesheet" href="../assets/language-toggle.css">
+</head>
+<body>
+    <h1>Meals</h1>
+    
+    <nav><a href="../index.html" aria-label="Home">🏠</a></nav>
+    
+    <div class="container">
+        <div class="card"><a href="../recipes/meals/Baby%20Dutch%20Potatoes.html">Roasted Baby Dutch Potatoes</a></div>
+        <div class="card"><a href="../recipes/meals/BBQ%20Pulled%20Chicken%20-%20Instant%20Pot.html">Instant Pot Pulled BBQ Chicken</a></div>
+        <div class="card"><a href="../recipes/meals/Brown%20Sugar%20Pork%20Chops.html">Brown Sugar Pork Chops</a></div>
+        <div class="card"><a href="../recipes/meals/ButterChicken.html">Butter Chicken</a></div>
+        <div class="card"><a href="../recipes/meals/PepperBoat.html">Перець лодочки</a></div>
+        <div class="card"><a href="../recipes/meals/Pot%20Roast%20-%20Instant%20Pot.html">Pot Roast - Instant Pot</a></div>
+        <div class="card"><a href="../recipes/meals/potato_wedges.html">Potato Wedges</a></div>
+        <div class="card"><a href="../recipes/meals/Rastryopki.html">Розтріпки</a></div>
+        <div class="card"><a href="../recipes/meals/Rice-Chicken%20Balls.html">Creamy Mozzarella-Stuffed BBQ Chicken &amp; Rice Balls</a></div>
+        <div class="card"><a href="../recipes/meals/Salmon%20-%20Air%20Fryer.html">Salmon - Air Fryer</a></div>
+        <div class="card"><a href="../recipes/meals/TurkeyBaked.html">Філе індички</a></div>
+        <div class="card"><a href="../recipes/meals/Млинці.html">Млинці</a></div>
+        <div class="card"><a href="../recipes/meals/Loaded%20Baked%20Potato.html">Loaded Baked Potato</a></div>
+    </div>
+    <script src="../assets/language-toggle.js"></script>
+</body>
+</html>

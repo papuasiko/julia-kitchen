@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Домашній батон | Julia's Kitchen</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="../../assets/language-toggle.css">
+    <script src="../../assets/language-toggle.js" defer></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap');
+        body { font-family: 'Inter', sans-serif; background-color: #F9FAFB; color: #1F2937; }
+        input:checked + span { text-decoration: line-through; color: #9CA3AF; }
+        .step-card { transition: all 0.3s ease; }
+        .step-card:hover { transform: translateX(5px); }
+    </style>
+</head>
+<body class="min-h-screen py-10 px-4 md:px-12">
+<main class="max-w-5xl mx-auto">
+    <nav class="mb-8"><a href="../../main/breads.html" class="text-orange-600 font-bold hover:underline">← Назад до хліба</a> <a href="../../index.html" aria-label="Home" class="text-xl ml-4" style="text-decoration:none">🏠</a></nav>
+    <header class="mb-12 text-center md:text-left">
+        <span class="inline-block py-1 px-3 mb-3 bg-amber-100 text-amber-800 font-bold text-xs tracking-widest uppercase rounded-full">Випічка</span>
+        <h1 class="text-4xl md:text-6xl font-bold text-slate-900 mb-6">Домашній батон</h1>
+        <div class="flex flex-wrap gap-4 justify-center md:justify-start mt-6">
+            <div class="bg-white p-4 rounded-xl shadow-sm border border-slate-100 min-w-[140px]"><p class="text-xs text-slate-400 uppercase font-semibold">Температура</p><p class="text-lg font-bold">180–190°C (356–374°F)</p></div>
+            <div class="bg-white p-4 rounded-xl shadow-sm border border-slate-100 min-w-[140px]"><p class="text-xs text-slate-400 uppercase font-semibold">Випікання</p><p class="text-lg font-bold">20–25 хвилин</p></div>
+        </div>
+    </header>
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-12">
+        <section class="md:col-span-1"><h2 class="text-2xl font-bold mb-6 pb-2 border-b-2 border-slate-200">Інгредієнти</h2><ul class="space-y-4">
+            <li class="flex items-center gap-3"><input type="checkbox" id="i1" class="w-5 h-5 accent-amber-800"><label for="i1"><span>250 мл теплого молока або суміші молока й води</span></label></li>
+            <li class="flex items-center gap-3"><input type="checkbox" id="i2" class="w-5 h-5 accent-amber-800"><label for="i2"><span>5–7 г свіжих дріжджів або ½ ч. л. сухих</span></label></li>
+            <li class="flex items-center gap-3"><input type="checkbox" id="i3" class="w-5 h-5 accent-amber-800"><label for="i3"><span>1 ст. л. цукру</span></label></li>
+            <li class="flex items-center gap-3"><input type="checkbox" id="i4" class="w-5 h-5 accent-amber-800"><label for="i4"><span>Менше ніж ½ ч. л. солі</span></label></li>
+            <li class="flex items-center gap-3"><input type="checkbox" id="i5" class="w-5 h-5 accent-amber-800"><label for="i5"><span>30 г м'якого вершкового масла або маргарину</span></label></li>
+            <li class="flex items-center gap-3"><input type="checkbox" id="i6" class="w-5 h-5 accent-amber-800"><label for="i6"><span>1½ ст. л. олії</span></label></li>
+            <li class="flex items-center gap-3"><input type="checkbox" id="i7" class="w-5 h-5 accent-amber-800"><label for="i7"><span>350–450 г борошна</span></label></li>
+        </ul></section>
+        <section class="md:col-span-2"><h2 class="text-2xl font-bold mb-6 pb-2 border-b-2 border-slate-200">Приготування</h2><div class="space-y-6">
+            <div class="step-card bg-white p-6 rounded-2xl shadow-sm border border-slate-100"><span class="text-amber-800 font-bold block mb-1">Крок 01: Заміс</span><p class="text-lg">Розчиніть дріжджі й цукор у теплому молоці. Додайте сіль, м’яке вершкове масло й олію. Поступово вмішуйте просіяне борошно й вимішуйте 7–10 хвилин до м’якого еластичного тіста.</p></div>
+            <div class="step-card bg-white p-6 rounded-2xl shadow-sm border border-slate-100"><span class="text-amber-800 font-bold block mb-1">Крок 02: Перший підйом</span><p class="text-lg">Сформуйте кулю, покладіть у змащену олією миску, накрийте рушником або плівкою й залиште в теплі на 1–1,5 години, доки тісто збільшиться вдвічі.</p></div>
+            <div class="step-card bg-white p-6 rounded-2xl shadow-sm border border-slate-100"><span class="text-amber-800 font-bold block mb-1">Крок 03: Формування батона</span><p class="text-lg">Обімніть тісто, розкачайте або розтягніть у прямокутник завтовшки 1–1,5 см, щільно згорніть рулетом, защипніть шов і підверніть краї всередину.</p></div>
+            <div class="step-card bg-white p-6 rounded-2xl shadow-sm border border-slate-100"><span class="text-amber-800 font-bold block mb-1">Крок 04: Розстійка та надрізи</span><p class="text-lg">Викладіть батон швом донизу на деко з пергаментом, накрийте й залиште на 25–30 хвилин. Перед випіканням зробіть 4–5 косих надрізів гострим ножем або лезом. За бажанням змастіть молоком або водою.</p></div>
+            <div class="step-card bg-white p-6 rounded-2xl shadow-sm border border-slate-100"><span class="text-amber-800 font-bold block mb-1">Крок 05: Випікання</span><p class="text-lg">Розігрійте духовку до 180–190°C (356–374°F). Випікайте батон 20–25 хвилин до рівномірної золотистої скоринки.</p></div>
+            <div class="step-card bg-white p-6 rounded-2xl shadow-sm border border-slate-100"><span class="text-amber-800 font-bold block mb-1">Крок 06: Охолодження</span><p class="text-lg">Перекладіть готовий батон на решітку або рушник і повністю охолодіть перед нарізанням.</p></div>
+        </div>
+        <div class="mt-12 p-6 bg-slate-100 rounded-xl border border-slate-200" style="margin-top:20px;padding:20px;background:#f1f5f9;border-radius:12px;border:1px solid #e2e8f0;text-align:center"><p class="text-sm text-slate-600" style="margin:0"><strong>Джерело:</strong> <a href="http://www.youtube.com/watch?v=yIffs6iGJYA" target="_blank" style="color:#ea580c;text-decoration:none">Батон в домашніх умовах як в Пекарні</a></p></div>
+        </section>
+    </div>
+</main>
+<script>document.querySelectorAll('input[type="checkbox"]').forEach(box=>{box.addEventListener('change',e=>{const label=e.target.nextElementSibling;e.target.checked?label.classList.add('text-slate-400'):label.classList.remove('text-slate-400')})});</script>
+</body></html>

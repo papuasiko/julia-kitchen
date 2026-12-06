@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Розтріпки | Julia's Kitchen</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="../../assets/language-toggle.css">
+    <script src="../../assets/language-toggle.js" defer></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap');
+        body { font-family: 'Inter', sans-serif; background-color: #F9FAFB; color: #1F2937; }
+        input:checked + span { text-decoration: line-through; color: #9CA3AF; }
+        .step-card { transition: all 0.3s ease; }
+        .step-card:hover { transform: translateX(5px); }
+    </style>
+</head>
+<body class="min-h-screen py-10 px-4 md:px-12">
+
+    <main class="max-w-5xl mx-auto">
+        <nav class="mb-8">
+            <a href="../../main/meals.html" class="text-orange-600 font-bold hover:underline">← Назад до страв</a>
+            <a href="../../index.html" aria-label="Home" class="text-xl ml-4" style="text-decoration: none;">🏠</a>
+        </nav>
+
+        <header class="mb-12 text-center md:text-left">
+            <span class="inline-block py-1 px-3 mb-3 bg-amber-100 text-amber-800 font-bold text-xs tracking-widest uppercase rounded-full">
+                Домашня кухня
+            </span>
+            <h1 class="text-4xl md:text-6xl font-bold text-slate-900 mb-6">Розтріпки</h1>
+        </header>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-12">
+            <section class="md:col-span-1">
+                <h2 class="text-2xl font-bold mb-6 pb-2 border-b-2 border-slate-200">Інгредієнти</h2>
+                <ul class="space-y-4">
+                    <li class="flex items-center gap-3"><input type="checkbox" id="i1" class="w-5 h-5 accent-amber-800"><label for="i1" class="cursor-pointer"><span>Філе (2-3 шт.)</span></label></li>
+                    <li class="flex items-center gap-3"><input type="checkbox" id="i2" class="w-5 h-5 accent-amber-800"><label for="i2" class="cursor-pointer"><span>2 середні цибулі</span></label></li>
+                    <li class="flex items-center gap-3"><input type="checkbox" id="i3" class="w-5 h-5 accent-amber-800"><label for="i3" class="cursor-pointer"><span>Борошно (кілька ложок)</span></label></li>
+                    <li class="flex items-center gap-3"><input type="checkbox" id="i4" class="w-5 h-5 accent-amber-800"><label for="i4" class="cursor-pointer"><span>Сіль, перець</span></label></li>
+                    <li class="flex items-center gap-3"><input type="checkbox" id="i5" class="w-5 h-5 accent-amber-800"><label for="i5" class="cursor-pointer"><span>Сметана / йогурт (кілька ложок)</span></label></li>
+                    <li class="flex items-center gap-3"><input type="checkbox" id="i6" class="w-5 h-5 accent-amber-800"><label for="i6" class="cursor-pointer"><span>1 яйце</span></label></li>
+                </ul>
+            </section>
+
+            <section class="md:col-span-2">
+                <h2 class="text-2xl font-bold mb-6 pb-2 border-b-2 border-slate-200">Приготування</h2>
+                <div class="space-y-6">
+                    <div class="step-card bg-white p-6 rounded-2xl shadow-sm border border-slate-100">
+                        <span class="text-amber-800 font-bold block mb-1">Крок 01</span>
+                        <p class="text-lg">Підготуйте інгредієнти та змішайте їх. Консистенція суміші має бути як у густої сметани.</p>
+                    </div>
+                    <div class="step-card bg-white p-6 rounded-2xl shadow-sm border border-slate-100">
+                        <span class="text-amber-800 font-bold block mb-1">Крок 02</span>
+                        <p class="text-lg">Обсмажуйте на сковорідці до готовності. Якщо під час приготування страва розвалюється — додайте ще одне яйце для скріплення.</p>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <script>
+        document.querySelectorAll('input[type="checkbox"]').forEach(box => {
+            box.addEventListener('change', (e) => {
+                const label = e.target.nextElementSibling;
+                e.target.checked ? label.classList.add('text-slate-400') : label.classList.remove('text-slate-400');
+            });
+        });
+    </script>
+</body>
+</html>

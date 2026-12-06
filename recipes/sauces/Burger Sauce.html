@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Best Ever Burger Sauce | Julia's Kitchen</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="../../assets/language-toggle.css">
+    <script src="../../assets/language-toggle.js" defer></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap');
+        body { font-family: 'Inter', sans-serif; background-color: #F9FAFB; color: #1F2937; }
+        .accent-border { border-left: 4px solid #6E4631; }
+        input:checked + span { text-decoration: line-through; color: #9CA3AF; }
+        .step-card { transition: all 0.3s ease; }
+        .step-card:hover { transform: translateX(5px); }
+    </style>
+</head>
+<body class="min-h-screen py-10 px-4 md:px-12">
+
+    <main class="max-w-5xl mx-auto">
+        <!-- Navigation -->
+        <nav class="mb-8">
+            <a href="../../main/sauces.html" class="text-orange-600 font-bold hover:underline">← Back to Sauces</a>
+            <a href="../../index.html" aria-label="Home" class="text-xl ml-4" style="text-decoration: none;">🏠</a>
+        </nav>
+
+        <header class="mb-12 text-center md:text-left">
+            <span class="inline-block py-1 px-3 mb-3 bg-orange-100 text-orange-600 font-bold text-xs tracking-widest uppercase rounded-full">
+                Condiment Essential
+            </span>
+            <h1 class="text-4xl md:text-6xl font-bold text-slate-900 mb-6 leading-tight">
+                Best Ever Burger Sauce <br class="hidden md:block"> (Copycat Big Mac Sauce)
+            </h1>
+            
+            <div class="flex flex-wrap gap-4 justify-center md:justify-start mt-6">
+                <div class="bg-white p-4 rounded-xl shadow-sm border border-slate-100 min-w-[140px]">
+                    <p class="text-xs text-slate-400 uppercase font-semibold">Prep Time</p>
+                    <p class="text-lg font-bold">10 Mins</p>
+                </div>
+            </div>
+        </header>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-12">
+            <section class="md:col-span-1">
+                <h2 class="text-2xl font-bold mb-6 pb-2 border-b-2 border-slate-200">Ingredients</h2>
+                <ul class="space-y-4">
+                    <li class="flex items-center gap-3"><input type="checkbox" id="i1" class="w-5 h-5 accent-amber-800"><label for="i1" class="cursor-pointer">½ cup Mayonnaise</label></li>
+                    <li class="flex items-center gap-3"><input type="checkbox" id="i2" class="w-5 h-5 accent-amber-800"><label for="i2" class="cursor-pointer">4 tbsp Ketchup</label></li>
+                    <li class="flex items-center gap-3"><input type="checkbox" id="i3" class="w-5 h-5 accent-amber-800"><label for="i3" class="cursor-pointer">1 tbsp Mustard (or Dijon)</label></li>
+                    <li class="flex items-center gap-3"><input type="checkbox" id="i4" class="w-5 h-5 accent-amber-800"><label for="i4" class="cursor-pointer">2 tbsp Sweet Relish (drained)</label></li>
+                    <li class="flex items-center gap-3"><input type="checkbox" id="i5" class="w-5 h-5 accent-amber-800"><label for="i5" class="cursor-pointer">½ tsp Garlic Powder</label></li>
+                    <li class="flex items-center gap-3"><input type="checkbox" id="i6" class="w-5 h-5 accent-amber-800"><label for="i6" class="cursor-pointer">1 tsp Paprika</label></li>
+                    <li class="flex items-center gap-3"><input type="checkbox" id="i7" class="w-5 h-5 accent-amber-800"><label for="i7" class="cursor-pointer">1 tsp Worcestershire sauce</label></li>
+                </ul>
+            </section>
+
+            <section class="md:col-span-2">
+                <h2 class="text-2xl font-bold mb-6 pb-2 border-b-2 border-slate-200">Instructions</h2>
+                <div class="space-y-6">
+                    <div class="step-card bg-white p-6 rounded-2xl shadow-sm border border-slate-100">
+                        <span class="text-amber-800 font-bold">01</span>
+                        <p class="text-lg mt-2">Add mayonnaise, ketchup, mustard, garlic powder, paprika, Worcestershire, and sweet relish into a medium bowl.</p>
+                    </div>
+                    <div class="step-card bg-white p-6 rounded-2xl shadow-sm border border-slate-100">
+                        <span class="text-amber-800 font-bold">02</span>
+                        <p class="text-lg mt-2">Mix all ingredients well until smooth and fully combined.</p>
+                    </div>
+                    <div class="step-card bg-white p-6 rounded-2xl shadow-sm border border-slate-100">
+                        <span class="text-amber-800 font-bold">03</span>
+                        <p class="text-lg mt-2"><strong>Pro-Tip:</strong> Make in advance and let sit in the fridge to allow flavors to blend into a perfect harmony.</p>
+                    </div>
+                    <div class="step-card bg-white p-6 rounded-2xl shadow-sm border border-slate-100">
+                        <span class="text-amber-800 font-bold">04</span>
+                        <p class="text-lg mt-2">Store in an airtight container in the fridge for up to 2 weeks.</p>
+                    </div>
+                </div>
+
+                <!-- Source Link Section -->
+                <div class="mt-12 p-6 bg-slate-100 rounded-xl border border-slate-200">
+                    <p class="text-sm text-slate-600"><strong>Source:</strong> Recipe adapted from 
+                        <a href="https://tastegreatfoodie.com/best-ever-burger-sauce/" target="_blank" class="text-orange-600 hover:underline">Taste Great Foodie</a></p>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <script>
+        document.querySelectorAll('input[type="checkbox"]').forEach(box => {
+            box.addEventListener('change', (e) => {
+                const label = e.target.nextElementSibling;
+                e.target.checked ? label.classList.add('text-slate-400') : label.classList.remove('text-slate-400');
+            });
+        });
+    </script>
+</body>
+</html>

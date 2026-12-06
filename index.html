@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Julia's Kitchen Archive</title>
+    <link rel="stylesheet" href="assets/language-toggle.css">
+    <style>
+        :root {
+            --bg-color: #fdf6f6;
+            --card-bg: #ffffff;
+            --primary-text: #7d6e6e;
+            --accent-color: #f8d7da;
+            --border-radius: 20px;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--primary-text);
+            margin: 0;
+            padding: 20px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+        nav {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 10px;
+            margin-bottom: 32px;
+        }
+        nav a {
+            text-decoration: none;
+            color: var(--primary-text);
+            padding: 10px 20px;
+            background: var(--card-bg);
+            border-radius: 999px;
+            border: 1px solid var(--accent-color);
+            transition: 0.25s;
+        }
+        nav a:hover { background: var(--accent-color); }
+        .container {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+            gap: 20px;
+            width: 100%;
+            max-width: 1000px;
+        }
+        .card {
+            position: relative;
+            background: var(--card-bg);
+            padding: 22px 20px 18px;
+            border-radius: 16px;
+            text-align: left;
+            border: 1px solid #eee4e5;
+            border-left-width: 5px;
+            box-shadow: 0 3px 10px rgba(125,110,110,0.06);
+            transition: transform 0.2s, box-shadow 0.2s;
+        }
+        .card:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 8px 18px rgba(125,110,110,0.10);
+        }
+        .card a {
+            display: block;
+            text-decoration: none;
+            color: #6e6161;
+            font-weight: 700;
+            line-height: 1.35;
+        }
+        .card::before {
+            display: block;
+            margin-bottom: 8px;
+            font-size: 0.72rem;
+            font-weight: 700;
+            letter-spacing: 0.08em;
+            text-transform: uppercase;
+        }
+        .card.dessert { border-left-color: #dba1ae; }
+        .card.dessert::before { content: "Dessert"; color: #a66b78; }
+        .card.soup { border-left-color: #d4bb77; }
+        .card.soup::before { content: "Soup"; color: #9a7f3d; }
+        .card.meal { border-left-color: #a77880; }
+        .card.meal::before { content: "Meal"; color: #89555e; }
+        .card.sauce { border-left-color: #91aabd; }
+        .card.sauce::before { content: "Sauce"; color: #668298; }
+    </style>
+</head>
+<body>
+
+    <h1>Julia's Kitchen</h1>
+
+    <nav>
+        <a href="main/desserts.html">Desserts</a>
+        <a href="main/soups.html">Soups</a>
+        <a href="main/meals.html">Meals</a>
+        <a href="main/sauces.html">Sauces</a>
+        <a href="main/breads.html">Bread</a>
+    </nav>
+
+    <div class="container">
+        <!-- Desserts -->
+        <div class="card dessert"><a href="recipes/desserts/brownie_recipe.html">Gooey Brownies</a></div>
+        <div class="card dessert"><a href="recipes/desserts/Chocolate%20Chip%20Cookies.html">Chocolate Chip Cookies</a></div>
+        <div class="card dessert"><a href="recipes/desserts/Banana%20Muffins.html">Banana Muffins</a></div>
+        <div class="card dessert"><a href="recipes/desserts/Апельсиново-шоколадне%20печиво.html">Апельсиново-шоколадне печиво</a></div>
+        <div class="card dessert"><a href="recipes/desserts/Горіховий%20щербет.html">Горіховий щербет</a></div>
+        <div class="card dessert"><a href="recipes/desserts/Шоколадний%20торт.html">Шоколадний торт</a></div>
+        <div class="card dessert"><a href="recipes/desserts/Ніжний%20десерт.html">Ніжний десерт</a></div>
+        <div class="card dessert"><a href="recipes/desserts/Гарячий%20шоколад.html">Гарячий шоколад</a></div>
+        
+        <!-- Meals -->
+        <div class="card meal"><a href="recipes/meals/Baby%20Dutch%20Potatoes.html">Roasted Baby Dutch Potatoes</a></div>
+        <div class="card meal"><a href="recipes/meals/BBQ%20Pulled%20Chicken%20-%20Instant%20Pot.html">Instant Pot Pulled BBQ Chicken</a></div>
+        <div class="card meal"><a href="recipes/meals/Brown%20Sugar%20Pork%20Chops.html">Brown Sugar Pork Chops</a></div>
+        <div class="card meal"><a href="recipes/meals/ButterChicken.html">Butter Chicken</a></div>
+        <div class="card meal"><a href="recipes/meals/PepperBoat.html">Перець лодочки</a></div>
+        <div class="card meal"><a href="recipes/meals/Pot%20Roast%20-%20Instant%20Pot.html">Pot Roast (Instant Pot)</a></div>
+        <div class="card meal"><a href="recipes/meals/potato_wedges.html">Potato Wedges</a></div>
+        <div class="card meal"><a href="recipes/meals/Rastryopki.html">Розтріпки</a></div>
+        <div class="card meal"><a href="recipes/meals/Rice-Chicken%20Balls.html">Creamy Mozzarella-Stuffed BBQ Chicken &amp; Rice Balls</a></div>
+        <div class="card meal"><a href="recipes/meals/Salmon%20-%20Air%20Fryer.html">Salmon (Air Fryer)</a></div>
+        <div class="card meal"><a href="recipes/meals/TurkeyBaked.html">Філе індички</a></div>
+        <div class="card meal"><a href="recipes/meals/Млинці.html">Млинці</a></div>
+        <div class="card meal"><a href="recipes/meals/Loaded%20Baked%20Potato.html">Loaded Baked Potato</a></div>
+        
+        <!-- Soups -->
+        <div class="card soup"><a href="recipes/soups/Суп%20з%20фрикадельками.html">Суп з фрикадельками</a></div>
+        
+        <!-- Sauces -->
+        <div class="card sauce"><a href="recipes/sauces/Alfredo.html">Alfredo Sauce</a></div>
+        <div class="card sauce"><a href="recipes/sauces/Burger%20Sauce.html">Burger Sauce</a></div>
+        <div class="card sauce"><a href="recipes/sauces/CreamyTomato.html">Creamy Tomato Sauce</a></div>
+
+        <!-- Bread -->
+        <div class="card meal"><a href="recipes/breads/Домашній%20батон.html">Домашній батон</a></div>
+    </div>
+
+    <script src="assets/language-toggle.js"></script>
+</body>
+</html>

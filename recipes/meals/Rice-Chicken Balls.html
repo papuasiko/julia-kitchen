@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Creamy Mozzarella-Stuffed BBQ Chicken & Rice Balls</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap');
+        body { font-family: 'Inter', sans-serif; background-color: #F9FAFB; color: #1F2937; }
+        input:checked + span { text-decoration: line-through; color: #9CA3AF; }
+        .step-card { transition: all 0.3s ease; }
+        .step-card:hover { transform: translateX(5px); }
+    </style>
+    <link rel="stylesheet" href="../../assets/language-toggle.css">
+    <script src="../../assets/language-toggle.js" defer></script>
+</head>
+<body class="min-h-screen py-10 px-4 md:px-12">
+
+    <main class="max-w-5xl mx-auto">
+        <!-- Navigation -->
+        <nav class="mb-8">
+            <a href="../../main/meals.html" class="text-orange-600 font-bold hover:underline">← Back to Meals</a>
+            <a href="../../index.html" aria-label="Home" class="text-xl ml-4" style="text-decoration: none;">🏠</a>
+        </nav>
+
+        <header class="mb-12 text-center md:text-left">
+            <span class="inline-block py-1 px-3 mb-3 bg-amber-100 text-amber-800 font-bold text-xs tracking-widest uppercase rounded-full">
+                Air Fryer Snack
+            </span>
+            <h1 class="text-4xl md:text-6xl font-bold text-slate-900 mb-6">Creamy Mozzarella-Stuffed BBQ Chicken & Rice Balls</h1>
+        </header>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-12">
+            <section class="md:col-span-1">
+                <h2 class="text-2xl font-bold mb-6 pb-2 border-b-2 border-slate-200">Ingredients</h2>
+                <ul class="space-y-4">
+                    <li class="flex items-center gap-3"><input type="checkbox" id="i1" class="w-5 h-5 accent-amber-800"><label for="i1" class="cursor-pointer"><span>1 cup Cold leftover rice (2 parts)</span></label></li>
+                    <li class="flex items-center gap-3"><input type="checkbox" id="i2" class="w-5 h-5 accent-amber-800"><label for="i2" class="cursor-pointer"><span>1/2 cup BBQ pulled chicken (1 part)</span></label></li>
+                    <li class="flex items-center gap-3"><input type="checkbox" id="i3" class="w-5 h-5 accent-amber-800"><label for="i3" class="cursor-pointer"><span>1 spoonful Cream cheese</span></label></li>
+                    <li class="flex items-center gap-3"><input type="checkbox" id="i4" class="w-5 h-5 accent-amber-800"><label for="i4" class="cursor-pointer"><span>1 tbsp Butter, melted</span></label></li>
+                    <li class="flex items-center gap-3"><input type="checkbox" id="i5" class="w-5 h-5 accent-amber-800"><label for="i5" class="cursor-pointer"><span>1 whole raw egg</span></label></li>
+                    <li class="flex items-center gap-3"><input type="checkbox" id="i6" class="w-5 h-5 accent-amber-800"><label for="i6" class="cursor-pointer"><span>Handful of Mozzarella, shredded or cubed</span></label></li>
+                    <li class="flex items-center gap-3"><input type="checkbox" id="i7" class="w-5 h-5 accent-amber-800"><label for="i7" class="cursor-pointer"><span>Marinara sauce (for dipping)</span></label></li>
+                    <li class="flex items-center gap-3"><input type="checkbox" id="i8" class="w-5 h-5 accent-amber-800"><label for="i8" class="cursor-pointer"><span>Fresh veggies (cucumbers, cherry tomatoes, or lettuce)</span></label></li>
+                </ul>
+            </section>
+
+            <section class="md:col-span-2">
+                <h2 class="text-2xl font-bold mb-6 pb-2 border-b-2 border-slate-200">Cooking Steps</h2>
+                <div class="space-y-6">
+                    <div class="step-card bg-white p-6 rounded-2xl shadow-sm border border-slate-100">
+                        <span class="text-amber-800 font-bold block mb-1">Step 01: Prep the Chicken</span>
+                        <p class="text-lg">Chop the pulled chicken into very small, fine pieces. If the strands are too long, the balls will fall apart when you try to form them.</p>
+                    </div>
+                    <div class="step-card bg-white p-6 rounded-2xl shadow-sm border border-slate-100">
+                        <span class="text-amber-800 font-bold block mb-1">Step 02: Make the Base Mixture</span>
+                        <p class="text-lg">Maintaining a 2:1 ratio of rice to chicken ensures there is enough starch to soak up the wet ingredients. In a mixing bowl, combine the cold rice, finely chopped chicken, 1 spoonful of cream cheese, 1 tablespoon of melted butter, and 1 whole egg.</p>
+                    </div>
+                    <div class="step-card bg-white p-6 rounded-2xl shadow-sm border border-slate-100">
+                        <span class="text-amber-800 font-bold block mb-1">Step 03: Mash Thoroughly</span>
+                        <p class="text-lg">Using your hands or a sturdy fork, aggressively mix and mash everything together. The egg, butter, and cream cheese should coat the rice and chicken completely until it feels wet, sticky, and holds together when squeezed.</p>
+                    </div>
+                    <div class="step-card bg-white p-6 rounded-2xl shadow-sm border border-slate-100">
+                        <span class="text-amber-800 font-bold block mb-1">Step 04: Stuff and Roll</span>
+                        <p class="text-lg">Lightly wet your hands with tap water to keep the egg mixture from sticking. Scoop up some mixture and flatten it in your palm like a small pancake. Place a generous pinch of mozzarella in the middle. Fold the edges of the rice up around the cheese and roll it into a tight, golf-ball-sized sphere.</p>
+                    </div>
+                    <div class="step-card bg-white p-6 rounded-2xl shadow-sm border border-slate-100">
+                        <span class="text-amber-800 font-bold block mb-1">Step 05: Air Fry</span>
+                        <p class="text-lg">Place the stuffed balls into your air fryer basket in a single layer, making sure they do not touch. Cook at 190°C (375°F) for 10 to 12 minutes until the tops are golden brown and crispy. Do not force a flip if they feel too gooey—the circulating air will still cook the bottoms.</p>
+                    </div>
+                    <div class="step-card bg-white p-6 rounded-2xl shadow-sm border border-slate-100">
+                        <span class="text-amber-800 font-bold block mb-1">Step 06: Rest and Serve</span>
+                        <p class="text-lg">Let the basket sit untouched for 1 to 2 minutes after cooking so the cheese and egg can firm up. Gently lift the firm bites out. Dip the hot, crispy bites into warm marinara and snack on the cold, fresh veggies in between to completely wipe out any taste fatigue.</p>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <script>
+        document.querySelectorAll('input[type="checkbox"]').forEach(box => {
+            box.addEventListener('change', (e) => {
+                const label = e.target.nextElementSibling;
+                e.target.checked ? label.classList.add('text-slate-400') : label.classList.remove('text-slate-400');
+            });
+        });
+    </script>
+</body>
+</html>
