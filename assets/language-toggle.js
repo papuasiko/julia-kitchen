@@ -52,11 +52,19 @@
   categories.className = 'sticky-category-nav';
   categories.setAttribute('aria-label', 'Recipe categories');
   categories.innerHTML =
-    '<a href="' + depth + 'main/desserts.html">Desserts</a>' +
-    '<a href="' + depth + 'main/soups.html">Soups</a>' +
-    '<a href="' + depth + 'main/meals.html">Страви</a>' +
-    '<a href="' + depth + 'main/sauces.html">Sauces</a>' +
-    '<a href="' + depth + 'main/breads.html">Випічка</a>';
+    '<a href="' + depth + 'main/desserts.html" data-category="desserts">Desserts</a>' +
+    '<a href="' + depth + 'main/soups.html" data-category="soups">Soups</a>' +
+    '<a href="' + depth + 'main/meals.html" data-category="meals">Страви</a>' +
+    '<a href="' + depth + 'main/sauces.html" data-category="sauces">Sauces</a>' +
+    '<a href="' + depth + 'main/breads.html" data-category="breads">Випічка</a>';
+
+  const path = window.location.pathname;
+  const activeCategory = ['desserts','soups','meals','sauces','breads']
+    .find(category => path.includes('/' + category + '.') || path.includes('/' + category + '/'));
+  if (activeCategory) {
+    const activeLink = categories.querySelector('[data-category="' + activeCategory + '"]');
+    if (activeLink) activeLink.classList.add('active');
+  }
 
   const controls = document.createElement('div');
   controls.className = 'sticky-controls';
