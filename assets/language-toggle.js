@@ -48,6 +48,16 @@
   home.setAttribute('aria-label', 'Home');
   home.innerHTML = '<span>🏠</span><span>Julia\'s Kitchen</span>';
 
+  const categories = document.createElement('nav');
+  categories.className = 'sticky-category-nav';
+  categories.setAttribute('aria-label', 'Recipe categories');
+  categories.innerHTML =
+    '<a href="' + depth + 'main/desserts.html">Desserts</a>' +
+    '<a href="' + depth + 'main/soups.html">Soups</a>' +
+    '<a href="' + depth + 'main/meals.html">Страви</a>' +
+    '<a href="' + depth + 'main/sauces.html">Sauces</a>' +
+    '<a href="' + depth + 'main/breads.html">Випічка</a>';
+
   const controls = document.createElement('div');
   controls.className = 'sticky-controls';
 
@@ -65,6 +75,7 @@
   controls.appendChild(search);
   controls.appendChild(toggle);
   navbar.appendChild(home);
+  navbar.appendChild(categories);
   navbar.appendChild(controls);
   document.body.insertBefore(navbar, document.body.firstChild);
 
