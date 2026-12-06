@@ -1,6 +1,6 @@
 (() => {
   const pageLanguage = document.documentElement.lang === 'en' ? 'en' : 'uk';
-  const saved = localStorage.getItem('kitchen-language') || 'uk';
+  const saved = localStorage.getItem('kitchen-language') || 'en';
 
   const setTranslationCookie = (targetLanguage) => {
     document.cookie = `googtrans=/${pageLanguage}/${targetLanguage};path=/`;
