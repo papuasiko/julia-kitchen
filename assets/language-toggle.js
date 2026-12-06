@@ -36,8 +36,20 @@
     }
   };
 
-  const utility = document.createElement('div');
-  utility.className = 'utility-bar';
+  const navbar = document.createElement('header');
+  navbar.className = 'sticky-site-nav';
+
+  const depth = window.location.pathname.includes('/recipes/') ? '../../' :
+                window.location.pathname.includes('/main/') ? '../' : '';
+
+  const home = document.createElement('a');
+  home.className = 'sticky-home';
+  home.href = depth + 'index.html';
+  home.setAttribute('aria-label', 'Home');
+  home.innerHTML = '<span>🏠</span><span>Julia\'s Kitchen</span>';
+
+  const controls = document.createElement('div');
+  controls.className = 'sticky-controls';
 
   const search = document.createElement('input');
   search.type = 'search';
@@ -50,9 +62,11 @@
   toggle.setAttribute('aria-label', 'Recipe language');
   toggle.innerHTML = '<button type="button" data-lang="uk" aria-label="Українська">УКР</button><button type="button" data-lang="en" aria-label="English">АНГЛ</button>'; 
 
-  utility.appendChild(search);
-  utility.appendChild(toggle);
-  document.body.appendChild(utility);
+  controls.appendChild(search);
+  controls.appendChild(toggle);
+  navbar.appendChild(home);
+  navbar.appendChild(controls);
+  document.body.insertBefore(navbar, document.body.firstChild);
 
   search.addEventListener('input', () => {
     const query = search.value.trim().toLocaleLowerCase();
